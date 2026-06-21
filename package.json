@@ -1,0 +1,49 @@
+{
+  "name": "windscout-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for wind forecasts, live measurements, wave forecasts, and tides using Open-Meteo and Windfinder",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "windscout-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "mcp",
+    "wind",
+    "forecast",
+    "weather",
+    "kite",
+    "surf",
+    "windfinder",
+    "open-meteo",
+    "tides"
+  ],
+  "author": "Jan Willert",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jwillert/windscout-mcp"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:integration": "vitest run --config vitest.integration.config.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "cheerio": "^1.0.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0",
+    "tsx": "^4.0.0"
+  }
+}
